@@ -73,6 +73,13 @@ a{color:inherit}
 .search svg{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:16px;color:var(--muted)}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1;padding:2px}
 .chips::-webkit-scrollbar{display:none}
+.chipwrap{flex:1;min-width:0;position:relative}
+.chipwrap::after{content:"";position:absolute;left:0;bottom:0;width:34px;height:46px;background:linear-gradient(to right,rgba(245,242,234,.95),rgba(245,242,234,0));pointer-events:none}
+.chips-hint{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--muted);padding:0 4px 6px}
+.chips-hint b{font-weight:600;color:var(--ink)}
+.chips-hint i{font-style:normal;display:inline-block;animation:hintmv 1.2s ease-in-out infinite}
+@keyframes hintmv{0%,100%{transform:translateX(0)}50%{transform:translateX(-5px)}}
+@media (prefers-reduced-motion:reduce){.chips-hint i{animation:none}}
 .chip{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 15px;font:inherit;font-size:14px;font-weight:500;cursor:pointer;color:var(--ink);transition:all .25s;display:flex;gap:6px;align-items:center}
 .chip:hover{border-color:var(--olive);transform:translateY(-1px)}
 .chip.on{background:var(--olive);border-color:var(--olive);color:#f5f2ea}
@@ -430,7 +437,7 @@ footer{text-align:center;padding:30px 16px 24px;color:var(--muted);font-size:13p
       <input id="q" type="search" placeholder="دوّر على مكان…" autocomplete="off">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     </div>
-    <div class="chips" id="chips"></div>
+    <div class="chipwrap"><div class="chips-hint"><b>اختار القسم اللي تبيه 👇</b><span>اسحب <i>←</i></span></div><div class="chips" id="chips"></div></div>
   </div>
 </nav>
 
