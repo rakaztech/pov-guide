@@ -1,0 +1,36 @@
+name: SAYYER Android build
+on:
+  push:
+    branches: [android-app]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Latest guide page (offline copy inside the app)
+        uses: actions/checkout@v4
+        with: { ref: main, path: site-src }
+      - run: cp site-src/index.html app/src/main/assets/site/index.html && rm -rf site-src
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: android-actions/setup-android@v3
+      - run: sdkmanager "platforms;android-36" "build-tools;36.0.0" > /dev/null
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.14.3" }
+      - name: Build
+        env: { VERSION_CODE: "${{ github.run_number }}" }
+        run: gradle --no-daemon :app:bundleRelease :app:assembleDebug 2>&1 | tee build.log; test ${PIPESTATUS[0]} -eq 0
+      - name: Publish outputs to branch android-builds
+        if: always()
+        run: |
+          mkdir out && cp build.log out/ || true
+          find app/build/outputs -name '*.aab' -exec cp {} out/sayyer-unsigned.aab \; || true
+          find app/build/outputs -name '*debug*.apk' -exec cp {} out/sayyer-debug.apk \; || true
+          echo "run=${{ github.run_number }} sha=${{ github.sha }} status=${{ job.status }}" > out/info.txt
+          cd out && git init -q && git checkout -q -b android-builds
+          git config user.name "rakaz-ci" && git config user.email "ci@rakaztech.com"
+          git add -A && git commit -qm "build ${{ github.run_number }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" android-builds
