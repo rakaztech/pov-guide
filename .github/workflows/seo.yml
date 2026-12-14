@@ -1,0 +1,30 @@
+# مع كل تعديل على الدليل: يحدّث sitemap.xml و llms.txt و llms-full.txt،
+# ويبلّغ Bing و Yandex وغيرهم (IndexNow) إن الصفحة تغيّرت.
+name: SEO files
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [index.html, tools/seo-build.mjs]
+permissions:
+  contents: write
+concurrency: { group: seo, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node tools/seo-build.mjs
+      - name: Commit if changed
+        run: |
+          git add sitemap.xml llms.txt llms-full.txt
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git -c user.name="rakaz-bot" -c user.email="bot@rakaztech.com" commit -m "Update SEO files"
+          git pull --rebase origin main && git push
+      - name: Ping IndexNow
+        run: |
+          sleep 60
+          curl -sS -X POST https://api.indexnow.org/indexnow -H "content-type: application/json; charset=utf-8" \
+            -d '{"host":"pov.rakaztech.com","key":"eb772ca43067167eaa0f115445938d0a","keyLocation":"https://pov.rakaztech.com/eb772ca43067167eaa0f115445938d0a.txt","urlList":["https://pov.rakaztech.com/","https://pov.rakaztech.com/llms.txt","https://pov.rakaztech.com/llms-full.txt"]}' -w "\nHTTP %{http_code}\n" || true

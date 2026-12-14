@@ -40,3 +40,9 @@ ORU The Roastery، EQ Café، Clay، Fat Cap، Black Tap، The Burger Company، 
 
 ## مهم
 لا تمسح ولا تغيّر ملف `CNAME` — هو اللي يربط الصفحة بالدومين pov.rakaztech.com. أي رفع على فرع `main` يطلع على الموقع خلال دقيقة تقريباً.
+
+## محركات البحث والذكاء الاصطناعي
+- داخل `<head>` في `index.html`: وصف الصفحة، كلمات البحث، صورة المشاركة (`og.jpg`) وبيانات منظمة (schema.org). قائمة الأقسام والأماكن للبيانات المنظمة تنبني تلقائياً من `CATEGORIES`.
+- `robots.txt` يفتح الموقع لكل محركات البحث والمساعدات الذكية (Google، Bing، ChatGPT، Claude، Perplexity، Apple) ويخفي صفحة الإحصائيات.
+- `sitemap.xml` و `llms.txt` و `llms-full.txt` تتحدث تلقائياً مع كل تعديل على `index.html` (ملف `.github/workflows/seo.yml`)، ويتبلّغ Bing عن طريق IndexNow. لا تعدّلها يدوي.
+- ملف `eb772ca43067167eaa0f115445938d0a.txt` هو مفتاح IndexNow، لا تمسحه.
