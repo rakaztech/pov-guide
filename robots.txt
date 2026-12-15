@@ -22,4 +22,4 @@ User-agent: CCBot
 Allow: /
 Disallow: /stats.html
 
-Sitemap: https://pov.rakaztech.com/sitemap.xml
+Sitemap: https://sayyer.rakaztech.com/sitemap.xml

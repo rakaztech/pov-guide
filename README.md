@@ -31,7 +31,8 @@ ORU The Roastery، EQ Café، Clay، Fat Cap، Black Tap، The Burger Company، 
 
 ## النشر
 الصفحة منشورة حالياً على:
-- https://pov.rakaztech.com (الرابط المعتمد)
+- https://sayyer.rakaztech.com (الرابط المعتمد)
+- https://pov.rakaztech.com (الرابط القديم، يظل شغال عشان تطبيقات SAYYER)
 - (مستودع GitHub: rakaztech/pov-guide، والدومين عند Namecheap بحساب ركاز)
 التحديث على هالروابط يحتاج صلاحية على المستودع. بدونها، ارفع `index.html` على أي استضافة ثانية.
 
@@ -46,3 +47,6 @@ ORU The Roastery، EQ Café، Clay، Fat Cap، Black Tap، The Burger Company، 
 - `robots.txt` يفتح الموقع لكل محركات البحث والمساعدات الذكية (Google، Bing، ChatGPT، Claude، Perplexity، Apple) ويخفي صفحة الإحصائيات.
 - `sitemap.xml` و `llms.txt` و `llms-full.txt` تتحدث تلقائياً مع كل تعديل على `index.html` (ملف `.github/workflows/seo.yml`)، ويتبلّغ Bing عن طريق IndexNow. لا تعدّلها يدوي.
 - ملف `eb772ca43067167eaa0f115445938d0a.txt` هو مفتاح IndexNow، لا تمسحه.
+
+## الدومين الجديد
+sayyer.rakaztech.com يشتغل عن طريق Cloudflare Worker اسمه `sayyer-site` (حساب Rakaz Tech) يعرض نفس الموقع من pov.rakaztech.com بدون تحويل. GitHub Pages يظل على pov.rakaztech.com (ملف `CNAME`) لأن تطبيقات SAYYER الحالية مربوطة عليه. لما تنزل تحديثات التطبيقات اللي تقبل الدومينين، نقدر نحوّل القديم للجديد.
