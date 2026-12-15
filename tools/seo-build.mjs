@@ -3,7 +3,7 @@
 import fs from "node:fs";
 import vm from "node:vm";
 
-const SITE = "https://pov.rakaztech.com";
+const SITE = "https://sayyer.rakaztech.com";
 const html = fs.readFileSync(new URL("../index.html", import.meta.url), "utf8");
 
 const grab = (name, open, close) => {
