@@ -41,7 +41,7 @@ ORU The Roastery، EQ Café، Clay، Fat Cap، Black Tap، The Burger Company، 
 ارفع `index.html` وهذا الملف بمحادثة جديدة وقول: «هذي صفحة دليل POV، أبي أعدل عليها» واطلب التعديل.
 
 ## مهم
-لا تمسح ولا تغيّر ملف `CNAME` — هو اللي يربط الصفحة بالدومين pov.rakaztech.com. أي رفع على فرع `main` يطلع على الموقع خلال دقيقة تقريباً.
+لا تمسح ولا تغيّر ملف `CNAME` — هو اللي يربط الصفحة بالدومين sayyerkw.com. أي رفع على فرع `main` يطلع على الموقع خلال دقيقة تقريباً.
 
 ## محركات البحث والذكاء الاصطناعي
 - داخل `<head>` في `index.html`: وصف الصفحة، كلمات البحث، صورة المشاركة (`og.jpg`) وبيانات منظمة (schema.org). قائمة الأقسام والأماكن للبيانات المنظمة تنبني تلقائياً من `CATEGORIES`.
@@ -50,7 +50,6 @@ ORU The Roastery، EQ Café، Clay، Fat Cap، Black Tap، The Burger Company، 
 - ملف `eb772ca43067167eaa0f115445938d0a.txt` هو مفتاح IndexNow، لا تمسحه.
 
 ## الدومينات
-- sayyerkw.com هو الدومين النهائي. يشتغل عن طريق Cloudflare Worker بحساب محمد عايد يعرض نفس الموقع من pov.rakaztech.com بدون تحويل.
-- sayyer.rakaztech.com عن طريق Worker اسمه `sayyer-site` (حساب Rakaz Tech) يعرض نفس الموقع.
-- GitHub Pages يظل على pov.rakaztech.com (ملف `CNAME`) لأن تطبيقات SAYYER الحالية مربوطة عليه.
+- sayyerkw.com هو الدومين النهائي (دومين محمد عايد بحسابه في Cloudflare). مربوط مباشرة على GitHub Pages عن طريق ملف `CNAME`.
+- pov.rakaztech.com و sayyer.rakaztech.com يعرضون نفس الموقع عن طريق Cloudflare Workers (حساب Rakaz Tech) بدون تحويل. لا تشيلهم: تطبيقات SAYYER الحالية مربوطة على pov.rakaztech.com.
 - كل الروابط الرسمية داخل الموقع (canonical و og:url و schema و sitemap و robots) لازم تأشر على sayyerkw.com.
