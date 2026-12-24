@@ -31,7 +31,8 @@ ORU The Roastery، EQ Café، Clay، Fat Cap، Black Tap، The Burger Company، 
 
 ## النشر
 الصفحة منشورة حالياً على:
-- https://sayyer.rakaztech.com (الرابط المعتمد)
+- https://sayyerkw.com (الرابط المعتمد، دومين محمد عايد بحسابه في Cloudflare)
+- https://sayyer.rakaztech.com (الرابط السابق، يظل شغال)
 - https://pov.rakaztech.com (الرابط القديم، يظل شغال عشان تطبيقات SAYYER)
 - (مستودع GitHub: rakaztech/pov-guide، والدومين عند Namecheap بحساب ركاز)
 التحديث على هالروابط يحتاج صلاحية على المستودع. بدونها، ارفع `index.html` على أي استضافة ثانية.
@@ -48,5 +49,8 @@ ORU The Roastery، EQ Café، Clay، Fat Cap، Black Tap، The Burger Company، 
 - `sitemap.xml` و `llms.txt` و `llms-full.txt` تتحدث تلقائياً مع كل تعديل على `index.html` (ملف `.github/workflows/seo.yml`)، ويتبلّغ Bing عن طريق IndexNow. لا تعدّلها يدوي.
 - ملف `eb772ca43067167eaa0f115445938d0a.txt` هو مفتاح IndexNow، لا تمسحه.
 
-## الدومين الجديد
-sayyer.rakaztech.com يشتغل عن طريق Cloudflare Worker اسمه `sayyer-site` (حساب Rakaz Tech) يعرض نفس الموقع من pov.rakaztech.com بدون تحويل. GitHub Pages يظل على pov.rakaztech.com (ملف `CNAME`) لأن تطبيقات SAYYER الحالية مربوطة عليه. لما تنزل تحديثات التطبيقات اللي تقبل الدومينين، نقدر نحوّل القديم للجديد.
+## الدومينات
+- sayyerkw.com هو الدومين النهائي. يشتغل عن طريق Cloudflare Worker بحساب محمد عايد يعرض نفس الموقع من pov.rakaztech.com بدون تحويل.
+- sayyer.rakaztech.com عن طريق Worker اسمه `sayyer-site` (حساب Rakaz Tech) يعرض نفس الموقع.
+- GitHub Pages يظل على pov.rakaztech.com (ملف `CNAME`) لأن تطبيقات SAYYER الحالية مربوطة عليه.
+- كل الروابط الرسمية داخل الموقع (canonical و og:url و schema و sitemap و robots) لازم تأشر على sayyerkw.com.
