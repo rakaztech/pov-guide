@@ -39,6 +39,169 @@
  {"@type":["CollectionPage","TouristDestination"],"@id":"https://sayyer.rakaztech.com/#guide","url":"https://sayyer.rakaztech.com/","name":"دليل الكويت — مطاعم وكافيهات وأماكن سياحية","isPartOf":{"@id":"https://sayyer.rakaztech.com/#website"},"about":{"@type":"Country","name":"Kuwait","alternateName":"الكويت"},"inLanguage":"ar","primaryImageOfPage":"https://sayyer.rakaztech.com/og.jpg"}
 ]}
 </script>
+<!-- ============================================================
+     الإنجليزي (عربي / English) — العربي هو الافتراضي وما يتغيّر فيه شي.
+     كيف يشتغل: الصفحة تنكتب بالعربي مثل العادة، ولما الزائر يختار EN تتبدل النصوص من القوايم اللي تحت.
+     - مكان جديد اسمه عربي: أضف اسمه الإنجليزي في NAME_EN (بدونه يطلع بالعربي).
+     - قسم جديد: يكفي تكتب en داخل CATEGORIES.
+     - تصنيف جديد في TAGS، أو أي نص جديد بالصفحة: أضف ترجمته في UI_EN.
+     - رابط يفتح إنجليزي على طول: ‎/?lang=en
+     ============================================================ -->
+<script>
+const NAME_EN = {
+  "معرض الكويت الدولي للكتاب 49 – أرض المعارض · قاعة 5-6-7": "49th Kuwait International Book Fair – Fairgrounds · Halls 5-6-7",
+  "ليالي دسمان – الساحة الخارجية لمجمع دسمان": "Dasman Nights – Dasman Complex Outdoor Plaza",
+  "القصر الأحمر – الجهراء": "The Red Palace – Jahra",
+  "متحف الهاشمي البحري": "Al Hashemi Marine Museum",
+  "بيت السدو": "Sadu House",
+  "متحف طارق رجب": "Tareq Rajab Museum",
+  "متحف طارق رجب للخط الإسلامي": "Tareq Rajab Museum of Islamic Calligraphy",
+  "متحف قصر السلام": "Al Salam Palace Museum",
+  "متحف العلوم والتاريخ الطبيعي": "Science & Natural History Museum",
+  "متحف الفن الحديث": "Museum of Modern Art",
+  "متحف هابيتات": "Habitat Museum",
+  "المتحف البحري": "Maritime Museum",
+  "بيت ديكسون": "Dickson House",
+  "متحف الشرطة": "Police Museum",
+  "متحف السيارات التاريخية": "Historical Vehicles Museum",
+  "مركز اليرموك الثقافي – دار الآثار الإسلامية": "Yarmouk Cultural Centre – Dar al-Athar al-Islamiyyah",
+  "المركز الأمريكاني الثقافي": "The Amricani Cultural Centre",
+  "مركز عبدالعزيز حسين الثقافي": "Abdulaziz Hussain Cultural Centre",
+  "أبراج الكويت": "Kuwait Towers",
+  "المسجد الكبير": "The Grand Mosque",
+  "برج التحرير": "Liberation Tower",
+  "سوق المباركية": "Souq Al Mubarakiya",
+  "قرية البحار التاريخية": "Al Bahhar Historical Village",
+  "ساحة الصفاة": "Safat Square",
+  "قصر نايف": "Naif Palace",
+  "بوابة الشعب": "Al Shaab Gate",
+  "ديوان الروضان": "Diwan Al Roudan",
+  "بيت البدر": "Al Bader House",
+  "المدرسة القبلية": "Al Qibliya School",
+  "قاعة أحمد العدواني": "Ahmed Al Adwani Gallery",
+  "جبله للقهوة المختصة": "Jebla Specialty Coffee",
+  "تلقيمه": "Talgema",
+  "شاي خادر": "Khadr Tea",
+  "شاي جمر": "Chai Jmr",
+  "محبوك": "Mahbouk",
+  "شاي إستكان": "Istekan Tea",
+  "بخار": "Bukhar",
+  "خوص": "Khoos",
+  "الشمم – شاي أبو راشد": "Al Shemam – Abu Rashid Tea",
+  "شاي أسام": "Assam Tea",
+  "شاي هارون": "Haroun Tea",
+  "بيالتين": "Byaltain",
+  "بيت أحمد": "Bait Ahmad",
+  "الدلالوة": "Al Dalalwa",
+  "مسكوب": "Maskob",
+  "بيال": "Biyal",
+  "ورق": "Waraq",
+  "سدو": "Sadu Café",
+  "نعناع": "Na’na’",
+  "مطعم نكهه وبهار": "Nakha & Bhar Restaurant",
+  "مطعم دار جاسم": "Dar Jasem Restaurant",
+  "مطعم جدر نثري": "Jeder Nathri Restaurant",
+  "بوناشي": "Bonashi",
+  "المقاصيص": "Al Magasees",
+  "فريج الدهلة": "Freej Al Dahla",
+  "قاصد خير": "Gased Khair",
+  "بو فاطمة": "Bu Fatma",
+  "بن العميد – المباركية": "Bin Al Ameed – Mubarakiya",
+  "مقاهي سوق المباركية": "Souq Al Mubarakiya Cafés"
+};
+const UI_EN = {
+  // الواجهة
+  "دليل يتحدّث باستمرار": "Always up to date",
+  "دليلك الكامل بالكويت": "Your complete guide to Kuwait",
+  "أفضل المطاعم والكافيهات والأماكن اللي تستاهل تروحها، لا تنسى الفولو لكل جديد 👀": "The best restaurants, cafés and places worth visiting. Follow for everything new 👀",
+  "مكان": "places", "قسم": "sections",
+  "ابدأ الاستكشاف": "Start exploring", "الخريطة": "Map",
+  "افتح الخريطة وشوف شنو أقرب مكان لك": "Open the map and see what’s closest to you",
+  "دوّر على مكان…": "Search for a place…",
+  "اختار القسم اللي تبيه 👇": "Pick a section 👇", "اسحب": "Swipe", "←": "→",
+  "🗓️ آخر تحديث:": "🗓️ Last update:",
+  "ما لقينا شي بهالاسم 🤔": "Nothing found with that name 🤔",
+  "لا تنسى الفولو لكل جديد": "Follow us for everything new",
+  "كل فترة ننزل لستات جديدة ونحدّث الدليل": "We keep adding new lists and updating the guide",
+  "© POV — دليل الكويت": "© POV — Kuwait Guide",
+  "للأعلى": "Back to top", "الكل": "All", "شوف التفاصيل": "Details", "أعجبني": "Like", "إغلاق": "Close",
+  // صفحة المكان
+  "المنيو والطلب": "Menu & order", "افتح بقوقل ماب": "Google Maps", "انستقرامهم": "Instagram", "آخر شي نزلوه": "Latest posts",
+  // الخريطة
+  "خريطة POV": "POV Map", "الأقرب لي": "Near me", "الأقرب لك": "Closest to you",
+  "جاري تحميل الخريطة…": "Loading the map…", "تعذّر تحميل الخريطة، جرّب مرة ثانية": "Couldn’t load the map, please try again",
+  "جهازك ما يدعم تحديد الموقع": "Your device doesn’t support location", "جاري تحديد موقعك…": "Finding your location…",
+  "ما قدرنا نحدد موقعك، فعّل خدمة الموقع وجرّب": "Couldn’t find you. Turn on location and try again",
+  // قائمة تطبيق الأندرويد
+  "القائمة": "Menu", "قيّم التطبيق": "Rate the app", "شارك التطبيق": "Share the app", "سياسة الخصوصية": "Privacy policy", "اللغة": "Language", "‹": "›",
+  // التصنيفات (TAGS)
+  "مركز ثقافي": "Cultural center", "معرض": "Exhibition", "فعالية": "Event", "كافيه": "Café", "دجاج تندر": "Chicken tenders", "مخيم": "Camp",
+  "سويت": "Sweets", "أكل عالمي": "International", "إيطالي": "Italian", "قاليري": "Gallery", "آسيوي": "Asian", "بيغل ومخبوزات": "Bagels & bakery",
+  "تايلندي": "Thai", "معلم": "Landmark", "3 نجوم": "3 stars", "4 نجوم": "4 stars", "5 نجوم": "5 stars", "مطعم راقي": "Fine dining",
+  "مخبز وقهوة": "Bakery & coffee", "مطعم وكافيه": "Restaurant & café", "يوناني": "Greek", "متحف": "Museum", "حديقة حيوان": "Zoo", "أساي": "Açaí",
+  "مطعم": "Restaurant", "ياباني": "Japanese", "هندي": "Indian", "لبناني": "Lebanese", "مشاوي": "Grills", "برجر": "Burgers", "برقر": "Burgers",
+  "كويتي": "Kuwaiti", "تراثي": "Heritage", "صحي": "Healthy", "فطور": "Breakfast", "ريوق": "Breakfast", "ماتشا": "Matcha", "شاي": "Tea", "شاهي": "Tea",
+  "مخبز": "Bakery", "حلويات": "Sweets", "سينما": "Cinema", "فندق": "Hotel", "مجمع": "Mall", "روفتوب": "Rooftop", "حديقة": "Park", "جديد": "New"
+};
+const I18N = (() => {
+  const KEY = "pov_lang", root = document.documentElement, AR = /[؀-ۿ←‹]/;
+  const MON = { "يناير":"January","فبراير":"February","مارس":"March","أبريل":"April","مايو":"May","يونيو":"June","يوليو":"July","أغسطس":"August","سبتمبر":"September","أكتوبر":"October","نوفمبر":"November","ديسمبر":"December" };
+  const META = { title: "SAYYER — Kuwait Guide | Restaurants, cafés and places to visit", description: "Your complete guide to Kuwait: the best restaurants, cafés, attractions, outdoor spots, hotels and malls, with map, menu and Instagram for every place." };
+  let lang = "ar", dict = null, obs = null;
+  try {
+    const u = new URL(location.href), q = u.searchParams.get("lang");
+    if (q === "en" || q === "ar") { try { localStorage.setItem(KEY, q); } catch (e) {} lang = q; u.searchParams.delete("lang"); history.replaceState(history.state, "", u.pathname + u.search + u.hash); }
+    else lang = localStorage.getItem(KEY) === "en" ? "en" : "ar";
+  } catch (e) {}
+  const build = () => { const d = Object.assign(Object.create(null), UI_EN);
+    for (const n in NAME_EN) { d[n] = NAME_EN[n]; const a = n.split(" – "), b = NAME_EN[n].split(" – "); if (a.length === b.length) a.forEach((x, i) => { if (!(x in d)) d[x] = b[i]; }); }
+    CATEGORIES.forEach(c => { d[c.ar] = c.en; d[c.icon + " " + c.ar] = c.icon + " " + c.en; });
+    return d; };
+  // يرجّع الترجمة، أو نفس النص إذا ما نعرفه
+  const t = s => { if (!AR.test(s)) return s;
+    if (!dict) try { dict = build(); } catch (e) {}      // قبل ما تنقرا CATEGORIES نكتفي بنصوص الواجهة
+    const d = dict || UI_EN, k = s.trim(); let r = d[k];
+    if (r === undefined && k.includes(" · ")) r = k.split(" · ").map(t).join(" · ");
+    if (r === undefined) r = k.replace(/^(\d+) موقع على الخريطة$/, "$1 locations on the map").replace(/^(\d+) مكان$/, "$1 places")
+      .replace(/^([\d.]+) كم$/, "$1 km").replace(/^(\d+) م$/, "$1 m").replace(/^الإصدار /, "Version ")
+      .replace(/(^|\s)([؀-ۿ]+)(?=\s|$)/g, (m, a, w) => MON[w] ? a + MON[w] : m);
+    return s.replace(k, () => r); };
+  const saved = new WeakMap(), ATTR = ["placeholder", "aria-label"];
+  const swap = (o, key, get, set) => { let m = saved.get(o); if (!m) saved.set(o, m = {});
+    const now = get(); if (now === null) return; const p = m[key];
+    if (lang === "en") { const e = t(now); if (e !== now) { m[key] = { ar: now, en: e }; set(e); } }
+    else if (p && p.en === now) set(p.ar); };
+  const walk = n => {
+    if (n.nodeType === 3) { swap(n, "text", () => n.nodeValue, v => { n.nodeValue = v; }); return; }
+    if (n.nodeType !== 1 || /^(SCRIPT|STYLE|IFRAME)$/.test(n.tagName) || n.hasAttribute("data-noi18n")) return;
+    ATTR.forEach(a => { if (n.hasAttribute(a)) swap(n, a, () => n.getAttribute(a), v => n.setAttribute(a, v)); });
+    n.childNodes.forEach(walk); };
+  const head = () => { const de = document.querySelector('meta[name="description"]');
+    if (!head.ar) head.ar = { title: document.title, description: de ? de.content : "" };
+    const m = lang === "en" ? META : head.ar; document.title = m.title; if (de) de.content = m.description; };
+  const page = () => { root.lang = lang; root.dir = lang === "en" ? "ltr" : "rtl"; };
+  const watch = () => { if (lang === "en" && !obs) { obs = new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(walk))); obs.observe(root, { childList: true, subtree: true }); }
+    else if (lang !== "en" && obs) { obs.disconnect(); obs = null; } };
+  const paint = () => document.querySelectorAll("[data-setlang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.setlang === lang));
+  const set = l => { if (l === lang) return; lang = l; try { localStorage.setItem(KEY, l); } catch (e) {}
+    page(); watch(); head(); walk(document.body); paint();
+    const sec = document.querySelectorAll(".chips,.mv-chips"); sec.forEach(c => { c.scrollLeft = 0; });
+    dispatchEvent(new Event("langchange")); try { track("language_select", { language: l }); } catch (e) {} };
+  page(); watch();
+  document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-langtoggle],[data-setlang]"); if (b) set(b.dataset.setlang || (lang === "en" ? "ar" : "en")); });
+  // تطبيق الأندرويد: نضيف اختيار اللغة داخل قائمة التطبيق (القائمة يحطها التطبيق نفسه بعد ما تفتح الصفحة)
+  const appMenu = () => { const list = document.querySelector(".sy-sh .sy-list"); if (!list) return false;
+    if (!list.querySelector(".sy-lang")) { const r = document.createElement("div"); r.className = "sy-lang";
+      r.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.500 6 3.500 9s-.5 6-3.500 9c-3-3-3.500-6-3.500-9s.5-6 3.500-9z"/></svg><span>اللغة</span><div class="sy-seg" data-noi18n><button type="button" data-setlang="ar" lang="ar">عربي</button><button type="button" data-setlang="en" lang="en">English</button></div>';
+      list.prepend(r); if (lang === "en") walk(r); paint(); }
+    return true; };
+  document.addEventListener("DOMContentLoaded", () => {
+    if (lang === "en") { head(); walk(document.body); }
+    if (window.SayyerApp && !appMenu()) { const o = new MutationObserver(() => { if (appMenu()) o.disconnect(); }); o.observe(document.body, { childList: true }); }
+  });
+  return { get en() { return lang === "en"; }, t, set };
+})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -369,7 +532,30 @@ footer{text-align:center;padding:30px 16px 24px;color:var(--muted);font-size:13p
 .pl-acts .full{grid-column:1/-1}
 .pl-ig h4{font-size:14px;margin:4px 0 9px;opacity:.75;font-weight:600}
 .pl-ig iframe{width:100%;border:0;border-radius:14px;background:#fff;display:block}
-@media (prefers-reduced-motion:reduce){.pl-bg,.pl-sheet{animation:none}}.cta-row{display:flex!important;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;width:100%;margin-top:30px}.cta-row .cta{margin:0!important}</style>
+@media (prefers-reduced-motion:reduce){.pl-bg,.pl-sheet{animation:none}}.cta-row{display:flex!important;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;width:100%;margin-top:30px}.cta-row .cta{margin:0!important}
+/* ---------- اللغة: زر EN / ع، وعكس الاتجاه بالإنجليزي ---------- */
+.langbtn{position:absolute;top:14px;left:14px;z-index:6;min-width:44px;height:44px;padding:0 12px;border-radius:999px;border:1px solid rgba(245,242,234,.3);background:rgba(255,255,255,.06);color:#f5f2ea;font:700 13px "Sora",sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .15s,background .2s}
+.langbtn:hover{background:rgba(255,255,255,.14)}.langbtn:active{transform:scale(.94)}
+.langbtn:focus-visible{outline:2px solid #f5f2ea;outline-offset:2px}
+.langbtn .to-ar{display:none;font:700 17px "Tajawal",sans-serif}
+[lang=en] .langbtn .to-ar{display:inline}[lang=en] .langbtn .to-en{display:none}
+.sy-lang{display:flex;align-items:center;gap:12px;height:56px;padding:0 14px;border-bottom:1px solid #e3e0d5;font:500 15px "Tajawal",sans-serif}
+.sy-lang>svg{color:#425644}
+.sy-seg{margin-inline-start:auto;display:flex;gap:2px;padding:2px;border-radius:999px;background:rgba(29,36,30,.07)}
+.sy-seg button{border:0;background:none;color:#1d241e;height:40px;padding:0 15px;border-radius:999px;font:700 14px "Tajawal",sans-serif;cursor:pointer}
+.sy-seg button[data-setlang=en]{font:600 13px "Sora",sans-serif}
+.sy-seg button[aria-pressed=true]{background:#425644;color:#f5f2ea}
+[dir=ltr] .logo-word,[dir=ltr] .nm b.ltr,[dir=ltr] .pl-head h3.ltr,[dir=ltr] .sec-head.bn .sec-title{text-align:left}
+[dir=ltr] .search input{padding:10px 14px 10px 40px}[dir=ltr] .search svg{right:auto;left:14px}
+[dir=ltr] .chipwrap::after{left:auto;right:0;background:linear-gradient(to left,rgba(245,242,234,.95),rgba(245,242,234,0))}
+[dir=ltr] .new{left:auto;right:10px}[dir=ltr] .totop{left:auto;right:20px}[dir=ltr] .progress{right:auto;left:0}
+[dir=ltr] .pl-x{left:auto;right:12px}[dir=ltr] .pl-head{padding-left:0;padding-right:44px}
+[dir=ltr] .leaflet-popup-content{direction:ltr;text-align:left}
+[lang=en] .nm b,[lang=en] .pl-head h3{font-family:"Sora","Tajawal",sans-serif}[lang=en] .nm b{font-weight:600;font-size:14.5px}
+.en-only{display:none;font-style:normal}[lang=en] .en-only{display:inline}[lang=en] .sec-head.bn .sec-title .en i{display:none}
+[dir=ltr] .sy-sh{direction:ltr}[dir=ltr] .sy-row{text-align:left}
+@media (max-width:760px){[dir=ltr] .logo-word{text-align:center}[dir=ltr] .pin{left:auto;right:8px}[dir=ltr] .like{left:auto;right:34px}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="lm-kw-towers" viewBox="0 0 130 250">
@@ -438,6 +624,7 @@ footer{text-align:center;padding:30px 16px 24px;color:var(--muted);font-size:13p
 <div class="progress" id="progress"></div>
 
 <header class="hero">
+  <button type="button" class="langbtn" data-langtoggle data-noi18n aria-label="English / عربي"><span class="to-en">EN</span><span class="to-ar">ع</span></button>
   <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grain"></div>
   <div class="lm lm1"><div class="sky"><svg class="lm-i s" style="" viewBox="0 0 120 200" aria-hidden="true"><use href="#lm-palm"/></svg><svg class="lm-i " style="" viewBox="0 0 90 220" aria-hidden="true"><use href="#lm-seif"/></svg><svg class="lm-i " style="" viewBox="0 0 170 220" aria-hidden="true"><use href="#lm-mosque"/></svg><svg class="lm-i t" style="" viewBox="0 0 100 300" aria-hidden="true"><use href="#lm-liberation"/></svg><svg class="lm-i xl" style="" viewBox="0 0 130 250" aria-hidden="true"><use href="#lm-kw-towers"/></svg><svg class="lm-i t" style="" viewBox="0 0 100 270" aria-hidden="true"><use href="#lm-hamra"/></svg><svg class="lm-i w" style="" viewBox="0 0 210 150" aria-hidden="true"><use href="#lm-dhow"/></svg><svg class="lm-i s" style="" viewBox="0 0 120 200" aria-hidden="true"><use href="#lm-palm"/></svg></div></div>
   <div class="hero-inner">
@@ -641,7 +828,7 @@ const sTier = (q, qs, c) => {            // 1 = مطابقة نصية، 2 = نف
   if (qs.every((w,i) => k.some(x => i < n-1 ? x === w : x.startsWith(w)))) return 5;   // بداية الاسم بالنطق (حرف أو حرفين)
   return null; };
 
-const initials = n => { const w=n.replace(/^(The|Al|ال)\s+/i,"").replace(/[%’'.&–-]/g," ").trim().split(/\s+/).filter(Boolean); return isAr(n)? w[0][0] : (w.length>1? w[0][0]+w[1][0] : w[0].slice(0,2)).toUpperCase(); };
+const initials = n => { if (I18N.en && NAME_EN[n]) n = NAME_EN[n]; const w=n.replace(/^(The|Al|ال)\s+/i,"").replace(/[%’'.&–-]/g," ").trim().split(/\s+/).filter(Boolean); return isAr(n)? w[0][0] : (w.length>1? w[0][0]+w[1][0] : w[0].slice(0,2)).toUpperCase(); };
 // ---------- الإحصائيات (Google Analytics) ----------
 window.dataLayer = window.dataLayer || [];
 function gtag(){ dataLayer.push(arguments); }
@@ -703,7 +890,7 @@ secEl.innerHTML = CATEGORIES.map((c,ci)=>{
   return `<section class="sec" id="${c.id}" data-c="${c.id}">
     <div class="sec-head bn" style="--h:${BN_HUES[ci%BN_HUES.length][0]};--h2:${BN_HUES[ci%BN_HUES.length][1]};--h3:${BN_HUES[ci%BN_HUES.length][2]}">
       <i class="bn-b b-a"></i><i class="bn-b b-b"></i><i class="bn-img" data-bg="${!BN_IMG[c.id]?"":BN_IMG[c.id].startsWith("photo-")?"https://images.unsplash.com/"+BN_IMG[c.id]+"?auto=format&fit=crop&w=1200&h=520&q=70":BN_IMG[c.id]}"></i>
-      <div class="sec-title"><div><h2>${c.ar}</h2><span class="en">${c.en} · ${c.items.length}</span></div></div>
+      <div class="sec-title"><div><h2>${c.ar}</h2><span class="en"><i style="font-style:normal">${c.en} · </i>${c.items.length}<em class="en-only"> places</em></span></div></div>
       <span class="count">${c.items.length} مكان</span>
     </div>
     <div class="grid">${c.items.map((it,i)=>{
@@ -739,7 +926,7 @@ let sIdx=null;
 const apply=()=>{
   const raw=document.getElementById("q").value.trim(), q=norm(raw), qs=q?skel(raw):[]; let any=false;
   if(q&&!sIdx){ sIdx=new Map(); const cn={}; CATEGORIES.forEach(c=>cn[c.id]=c.ar+" "+c.en);
-    document.querySelectorAll(".card").forEach(c=>{const n=c.dataset.name; sIdx.set(c,{ar:isAr(n),t:norm(n+" "+cn[c.dataset.cat]+" "+(TAGS[n]||"")),k:skel(n+" "+(TAGS[n]||""))})}); }
+    document.querySelectorAll(".card").forEach(c=>{const n=c.dataset.name, x=I18N.en?" "+(NAME_EN[n]||"")+" "+I18N.t(TAGS[n]||""):""; sIdx.set(c,{ar:isAr(n),t:norm(n+" "+cn[c.dataset.cat]+" "+(TAGS[n]||"")+x),k:skel(n+" "+(TAGS[n]||"")+x)})}); }
   if(q&&cat!=="all"){ cat="all"; chipsEl.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x.dataset.c==="all")); }   // البحث يدور بكل الأقسام
   const tier=new Map(); let best=9;
   if(q) document.querySelectorAll(".card").forEach(c=>{ if(cat!=="all"&&c.dataset.cat!==cat) return; const t=sTier(q,qs,sIdx.get(c)); if(t!==null){tier.set(c,t); if(t<best)best=t;} });
@@ -754,6 +941,7 @@ chipsEl.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)ret
   chipsEl.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));cat=b.dataset.c;apply();
   document.getElementById("guide").scrollIntoView({behavior:"smooth"});});
 document.getElementById("q").addEventListener("input",apply);
+addEventListener("langchange",()=>{sIdx=null;apply();document.querySelectorAll(".card .lg.mono.ar").forEach(x=>x.textContent=initials(x.closest(".card").dataset.name))});
 
 // progress + top button
 const tt=document.getElementById("totop"),pr=document.getElementById("progress");
