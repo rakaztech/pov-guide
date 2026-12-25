@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
+<meta name="apple-itunes-app" content="app-id=6838959116">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>POV — دليل الكويت | مطاعم وكافيهات وأماكن سياحية بالكويت</title>
 <!-- محركات البحث والذكاء الاصطناعي -->
@@ -112,6 +113,8 @@ const NAME_EN = {
 const UI_EN = {
   // الواجهة
   "دليل يتحدّث باستمرار": "Always up to date",
+  "التطبيق نزل بالأب ستور 🎉": "The app is on the App Store 🎉",
+  "حمّل سيّر على الآيفون": "Get SAYYER for iPhone",
   "دليلك الكامل بالكويت": "Your complete guide to Kuwait",
   "أفضل المطاعم والكافيهات والأماكن اللي تستاهل تروحها، لا تنسى الفولو لكل جديد 👀": "The best restaurants, cafés and places worth visiting. Follow for everything new 👀",
   "مكان": "places", "قسم": "sections",
@@ -239,6 +242,7 @@ a{color:inherit}
 .stat b{display:block;font-family:"Sora";font-size:30px;font-weight:700}
 .stat small{font-size:13px;color:rgba(245,242,234,.65)}
 .cta{display:inline-flex;align-items:center;gap:10px;margin-top:30px;background:#f5f2ea;color:var(--olive-d);text-decoration:none;font-weight:700;padding:14px 24px;border-radius:999px;opacity:0;animation:fadeUp .8s .9s forwards;transition:transform .3s,box-shadow .3s}
+.appcta{display:inline-flex;align-items:center;gap:12px;margin-top:18px;padding:9px 18px 9px 12px;border-radius:18px;background:rgba(245,242,234,.10);border:1px solid rgba(201,164,106,.65);color:#f5f2ea;text-decoration:none;opacity:0;animation:fadeUp .8s 1.1s forwards;transition:transform .3s,background .3s}.appcta:hover{transform:translateY(-3px);background:rgba(245,242,234,.18)}.appcta img{width:44px;height:44px;border-radius:11px;box-shadow:0 6px 14px -6px rgba(0,0,0,.6)}.appcta b{display:block;font-weight:800;font-size:15px;line-height:1.3}.appcta small{display:block;font-size:12.5px;opacity:.85;line-height:1.3}.appcta svg{flex:none;opacity:.9}
 .cta:hover{transform:translateY(-3px);box-shadow:0 14px 30px -12px rgba(0,0,0,.5)}
 .cta svg{animation:bob 1.6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(4px)}}
@@ -639,7 +643,7 @@ footer{text-align:center;padding:30px 16px 24px;color:var(--muted);font-size:13p
       </div>
       <div class="cta-row"><a href="#guide" class="cta">ابدأ الاستكشاف
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-      </a><button type="button" class="cta ghost" data-openmap="hero" style="cursor:pointer;font-family:inherit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4zM9 4v13.5M15 6.5V20"/></svg> الخريطة</button></div><button type="button" class="maphint" data-openmap><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><span>افتح الخريطة وشوف شنو أقرب مكان لك</span></button>
+      </a><button type="button" class="cta ghost" data-openmap="hero" style="cursor:pointer;font-family:inherit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4zM9 4v13.5M15 6.5V20"/></svg> الخريطة</button></div><div><a class="appcta" href="https://apps.apple.com/kw/app/id6838959116" target="_blank" rel="noopener" onclick="track&&track('app_download_click',{source:'hero',store:'appstore'})"><img src="icon-192.png" alt="" width="44" height="44"><span><b>التطبيق نزل بالأب ستور 🎉</b><small>حمّل سيّر على الآيفون</small></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a></div><button type="button" class="maphint" data-openmap><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><span>افتح الخريطة وشوف شنو أقرب مكان لك</span></button>
     </div>
     <div class="photo-wrap">
       <div class="ring"></div>
@@ -721,7 +725,7 @@ footer{text-align:center;padding:30px 16px 24px;color:var(--muted);font-size:13p
    - لتمييز مكان جديد: اكتب الاسم هكذا {n:"اسم المكان", isNew:true}
    - غيّر LAST_UPDATE مع كل تحديث
    ============================================================ */
-const LAST_UPDATE = "11 ديسمبر 2026";
+const LAST_UPDATE = "25 ديسمبر 2026";
 
 // رقم قياس Google Analytics (يبدأ بـ G-). إذا فاضي ما ينرسل أي إحصائيات.
 const GA_ID = "G-F7TG8ZSSE2";
