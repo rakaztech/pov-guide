@@ -16,7 +16,7 @@
 - المكان اللي ما له لوقو يطلع له مربع فيه أول حرفين من اسمه تلقائياً.
 
 ## الإنجليزي (EN / ع)
-الزائر يختار اللغة من زر EN فوق، وبتطبيق الأندرويد من القائمة بعد. العربي هو الافتراضي، والاختيار ينحفظ بالجهاز. رابط يفتح إنجليزي على طول: `https://sayyer.rakaztech.com/?lang=en`
+الزائر يختار اللغة من زر EN فوق، وبتطبيق الأندرويد من القائمة بعد. العربي هو الافتراضي، والاختيار ينحفظ بالجهاز. رابط يفتح إنجليزي على طول: `https://sayyerkw.com/?lang=en`
 - **قسم جديد:** اكتب `en` داخل `CATEGORIES` مثل باقي الأقسام.
 - **مكان جديد اسمه عربي:** أضف اسمه الإنجليزي في `NAME_EN` (أول ملف `index.html`). بدونه يطلع اسمه بالعربي حتى بالإنجليزي. الأماكن اللي اسمها إنجليزي ما تحتاج شي.
 - **تصنيف جديد في `TAGS` أو نص جديد بالصفحة:** أضف ترجمته في `UI_EN`.
@@ -38,7 +38,8 @@ ORU The Roastery، EQ Café، Clay، Fat Cap، Black Tap، The Burger Company، 
 
 ## النشر
 الصفحة منشورة حالياً على:
-- https://sayyer.rakaztech.com (الرابط المعتمد)
+- https://sayyerkw.com (الرابط المعتمد، دومين محمد عايد بحسابه في Cloudflare)
+- https://sayyer.rakaztech.com (الرابط السابق، يظل شغال)
 - https://pov.rakaztech.com (الرابط القديم، يظل شغال عشان تطبيقات SAYYER)
 - (مستودع GitHub: rakaztech/pov-guide، والدومين عند Namecheap بحساب ركاز)
 التحديث على هالروابط يحتاج صلاحية على المستودع. بدونها، ارفع `index.html` على أي استضافة ثانية.
@@ -47,7 +48,7 @@ ORU The Roastery، EQ Café، Clay، Fat Cap، Black Tap، The Burger Company، 
 ارفع `index.html` وهذا الملف بمحادثة جديدة وقول: «هذي صفحة دليل POV، أبي أعدل عليها» واطلب التعديل.
 
 ## مهم
-لا تمسح ولا تغيّر ملف `CNAME` — هو اللي يربط الصفحة بالدومين pov.rakaztech.com. أي رفع على فرع `main` يطلع على الموقع خلال دقيقة تقريباً.
+لا تمسح ولا تغيّر ملف `CNAME` — هو اللي يربط الصفحة بالدومين sayyerkw.com. أي رفع على فرع `main` يطلع على الموقع خلال دقيقة تقريباً.
 
 ## محركات البحث والذكاء الاصطناعي
 - داخل `<head>` في `index.html`: وصف الصفحة، كلمات البحث، صورة المشاركة (`og.jpg`) وبيانات منظمة (schema.org). قائمة الأقسام والأماكن للبيانات المنظمة تنبني تلقائياً من `CATEGORIES`.
@@ -55,5 +56,7 @@ ORU The Roastery، EQ Café، Clay، Fat Cap، Black Tap، The Burger Company، 
 - `sitemap.xml` و `llms.txt` و `llms-full.txt` تتحدث تلقائياً مع كل تعديل على `index.html` (ملف `.github/workflows/seo.yml`)، ويتبلّغ Bing عن طريق IndexNow. لا تعدّلها يدوي.
 - ملف `eb772ca43067167eaa0f115445938d0a.txt` هو مفتاح IndexNow، لا تمسحه.
 
-## الدومين الجديد
-sayyer.rakaztech.com يشتغل عن طريق Cloudflare Worker اسمه `sayyer-site` (حساب Rakaz Tech) يعرض نفس الموقع من pov.rakaztech.com بدون تحويل. GitHub Pages يظل على pov.rakaztech.com (ملف `CNAME`) لأن تطبيقات SAYYER الحالية مربوطة عليه. لما تنزل تحديثات التطبيقات اللي تقبل الدومينين، نقدر نحوّل القديم للجديد.
+## الدومينات
+- sayyerkw.com هو الدومين النهائي (دومين محمد عايد بحسابه في Cloudflare). مربوط مباشرة على GitHub Pages عن طريق ملف `CNAME`.
+- pov.rakaztech.com و sayyer.rakaztech.com يعرضون نفس الموقع عن طريق Cloudflare Workers (حساب Rakaz Tech) بدون تحويل. لا تشيلهم: تطبيقات SAYYER الحالية مربوطة على pov.rakaztech.com.
+- كل الروابط الرسمية داخل الموقع (canonical و og:url و schema و sitemap و robots) لازم تأشر على sayyerkw.com.
