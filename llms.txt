@@ -1,17 +1,17 @@
 # POV — دليل الكويت (POV Kuwait Guide)
 
-> دليل محدّث باستمرار لأفضل المطاعم والكافيهات والأماكن السياحية وأماكن التمشي في الكويت، من حساب @pov.kw على إنستغرام وتيك توك. فيه 23 قسم و554 مكان.
-> A continuously updated guide to the best restaurants, cafés, tourist attractions and things to do in Kuwait, curated by @pov.kw (Instagram & TikTok): 23 categories, 554 places.
+> دليل محدّث باستمرار لأفضل المطاعم والكافيهات والأماكن السياحية وأماكن التمشي في الكويت، من حساب @pov.kw على إنستغرام وتيك توك. فيه 23 قسم و555 مكان.
+> A continuously updated guide to the best restaurants, cafés, tourist attractions and things to do in Kuwait, curated by @pov.kw (Instagram & TikTok): 23 categories, 555 places.
 
 - الموقع / Website: https://sayyer.rakaztech.com/
-- آخر تحديث / Last updated: 27 ديسمبر 2026
+- آخر تحديث / Last updated: 28 ديسمبر 2026
 - إنستغرام / Instagram: https://www.instagram.com/pov.kw
 - تيك توك / TikTok: https://www.tiktok.com/@pov.kw
 
 ## الأقسام / Categories
 
 - [ترندات هالشهر — Trending This Month](https://sayyer.rakaztech.com/#trends) (19): In House، Santa Nata، République – JŌN، MINOS – JŌN، Tenderfellas – Shuwaikh، FAYE – Hessah Al Mubarak، Nue by Nomad – ONE SHARQ، La Pala – Bneid Al Gar، Say Suco، 24 Sukhumvit – Salmiya، Good Neighbor، The Butter Theory – Andalus Complex، Better from Scratch، BAKED – Bneid Al Gar، El Terra Café – Assima Mall Rooftop، Safir Camp – Dhubaiya، Little Jungle، Sway، PERO
-- [مجمعات تجارية — Shopping Malls](https://sayyer.rakaztech.com/#malls) (15): The Avenues، 360 Mall، Assima Mall، Al Hamra Luxury Center، The Warehouse Mall، Aventura Mall، Marina Mall، Al Kout Mall، The Gate Mall، Promenade Mall، Boulevard Mall، Mutlaa Complex – Jahra، Homz Mall – Dajeej، Jaber Mall، The Walk – Ardiya
+- [مجمعات تجارية — Shopping Malls](https://sayyer.rakaztech.com/#malls) (16): The Avenues، 360 Mall، Assima Mall، Al Hamra Luxury Center، The Warehouse Mall، Aventura Mall، Marina Mall، Al Kout Mall، The Gate Mall، Promenade Mall، Boulevard Mall، Mutlaa Complex – Jahra، Homz Mall – Dajeej، Jaber Mall، The Walk – Ardiya، Al Khiran Mall
 - [ترفيه وأماكن للتمشي — Entertainment & Outdoor Experiences](https://sayyer.rakaztech.com/#outdoor) (21): Al Shaheed Park، Hessah Al Mubarak District، Murouj، Aventura Mall، The Walk – Ardiya، Marina Crescent، Arabella Complex، The Scientific Center، Winter Wonderland Kuwait، Sheikh Jaber Al Ahmad Cultural Centre، Sheikh Abdullah Al Salem Cultural Centre، Andalus Complex، K-Land، Luna Park، MAR by Safir، Joun، Mutlaa Complex – Jahra، Messila Beach، Dhai Complex، Safir Camp – Dhubaiya، Little Jungle
 - [متاحف ومواقع ثقافية — Museums & Culture](https://sayyer.rakaztech.com/#culture) (32): القصر الأحمر – الجهراء، متحف الهاشمي البحري، بيت السدو، متحف طارق رجب، متحف طارق رجب للخط الإسلامي، متحف قصر السلام، متحف العلوم والتاريخ الطبيعي، متحف الفن الحديث، متحف هابيتات، المتحف البحري، بيت ديكسون، متحف الشرطة، متحف السيارات التاريخية، Sheikh Jaber Al Ahmad Cultural Centre، Sheikh Abdullah Al Salem Cultural Centre، مركز اليرموك الثقافي – دار الآثار الإسلامية، المركز الأمريكاني الثقافي، Contemporary Art Platform (CAP)، مركز عبدالعزيز حسين الثقافي، أبراج الكويت، المسجد الكبير، برج التحرير، سوق المباركية، قرية البحار التاريخية، ساحة الصفاة، قصر نايف، بوابة الشعب، ديوان الروضان، بيت البدر، المدرسة القبلية، قاعة أحمد العدواني، Sultan Gallery
 - [سينما — Cinemas](https://sayyer.rakaztech.com/#cinema) (6): Cinescape، VOX Cinemas، Grand Cinemas، 1954 Film House، Sky Cinema، OZONE Cinema
