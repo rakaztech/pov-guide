@@ -27,4 +27,4 @@ jobs:
         run: |
           sleep 60
           curl -sS -X POST https://api.indexnow.org/indexnow -H "content-type: application/json; charset=utf-8" \
-            -d '{"host":"sayyer.rakaztech.com","key":"eb772ca43067167eaa0f115445938d0a","keyLocation":"https://sayyer.rakaztech.com/eb772ca43067167eaa0f115445938d0a.txt","urlList":["https://sayyer.rakaztech.com/","https://sayyer.rakaztech.com/llms.txt","https://sayyer.rakaztech.com/llms-full.txt"]}' -w "\nHTTP %{http_code}\n" || true
+            -d '{"host":"sayyerkw.com","key":"eb772ca43067167eaa0f115445938d0a","keyLocation":"https://sayyerkw.com/eb772ca43067167eaa0f115445938d0a.txt","urlList":["https://sayyerkw.com/","https://sayyerkw.com/llms.txt","https://sayyerkw.com/llms-full.txt"]}' -w "\nHTTP %{http_code}\n" || true
